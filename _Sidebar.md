@@ -19,5 +19,5 @@
   - [Distributed Systems](https://github.com/m4guii/WebMap/wiki/Distributed-Systems)
   - [Cloud](https://github.com/m4guii/WebMap/wiki/Cloud)
   - [Security](https://github.com/m4guii/WebMap/wiki/Security)
-  - [Web Technology](https://github.com/m4guii/WebMap/wiki/Web-Techonology)
+  - [Web Technology](https://github.com/m4guii/WebMap/wiki/Web-Technology)
 - [Open Source](https://github.com/m4guii/WebMap/wiki/Open-Source)
