@@ -15,7 +15,7 @@
   - [DNS](https://github.com/m4guii/WebMap/wiki/DNS)
   - [Load Balancing](https://github.com/m4guii/WebMap/wiki/Load-Balancing)
   - [SQL](https://github.com/m4guii/WebMap/wiki/SQL)
-  - [No-SQL](https://github.com/m4guii/WebMap/wiki/No-SQL)
+  - [No-SQL](https://github.com/m4guii/WebMap/wiki/NO-SQL)
   - [Distributed Systems](https://github.com/m4guii/WebMap/wiki/Distributed-Systems)
   - [Cloud](https://github.com/m4guii/WebMap/wiki/Cloud)
   - [Security](https://github.com/m4guii/WebMap/wiki/Security)
