@@ -6,3 +6,7 @@ I would like to claim learning web / network has no programming involved but tha
 
 This was the book suggested for Python in my course:
 - [Programação em Python, João Pavão Martins](https://www.kufunda.net/publicdocs/Programa%C3%A7%C3%A3o%20em%20Python%20Introdu%C3%A7%C3%A3o%20%C3%A0%20programa%C3%A7%C3%A3o%20com%20m%C3%BAltiplos%20paradigmas%20(Jo%C3%A3o%20Pav%C3%A3o%20Martins).pdf) (in Portuguese)
+
+Understand: 
+- [] Variables 
+
