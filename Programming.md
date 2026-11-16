@@ -1,1 +1,5 @@
-programming essentials
+When I started university, I had zero programming experience. I had never written a single line of code in my life.
+
+If you're just starting out, I strongly recommend picking a single language and sticking with it for a while. It could be Python, C, or whatever catches your interest. Don't worry too much about choosing the "perfect" one. Once you understand the core logic and fundamentals of programming, picking up new languages down the road becomes a lot more intuitive. In my case, my degree started us off with Python, which turned out to be a fantastic gateway into the world of coding because of how easy it is to read. 
+
+I would like to claim learning web / network has no programming involved but that is just a lie, so yeah... maybe you should grab one or two programming language documentation books...
