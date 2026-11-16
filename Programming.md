@@ -4,4 +4,5 @@ If you're just starting out, I strongly recommend picking a single language and 
 
 I would like to claim learning web / network has no programming involved but that is just a lie, so yeah... maybe you should grab one or two programming language documentation books...
 
-Python - [Programação em Python: Introduçãao à Programação utilizando Múltiplos Paradigmas by João Pavão Martins](https://www.kufunda.net/publicdocs/Programa%C3%A7%C3%A3o%20em%20Python%20Introdu%C3%A7%C3%A3o%20%C3%A0%20programa%C3%A7%C3%A3o%20com%20m%C3%BAltiplos%20paradigmas%20(Jo%C3%A3o%20Pav%C3%A3o%20Martins).pdf) (Portuguese)
+This was the book suggested for Python in my course:
+- [Programação em Python by João Pavão Martins](https://www.kufunda.net/publicdocs/Programa%C3%A7%C3%A3o%20em%20Python%20Introdu%C3%A7%C3%A3o%20%C3%A0%20programa%C3%A7%C3%A3o%20com%20m%C3%BAltiplos%20paradigmas%20(Jo%C3%A3o%20Pav%C3%A3o%20Martins).pdf) (in Portuguese)
